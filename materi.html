@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Materi Pembelajaran</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #185a9d;
+    text-align: center;
+}
+
+.topik {
+    background: #f1f6fb;
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.topik:hover {
+    background: #e1ecf7;
+}
+
+.isi {
+    display: none;
+    padding: 12px;
+    margin-top: 6px;
+    border-left: 4px solid #3498db;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+a {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #3498db, #6dd5fa);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>📘 Materi Informatika</h1>
+<p>Klik setiap topik untuk membaca materi.</p>
+
+<div class="topik" onclick="toggle('m1')">1. Pengertian Informatika</div>
+<div class="isi" id="m1">
+Informatika adalah cabang ilmu yang mempelajari cara mengolah data menjadi informasi menggunakan teknologi komputer. 
+Dalam informatika, kita belajar tentang bagaimana komputer bekerja, bagaimana data disimpan, diproses, dan dikirim, 
+serta bagaimana manusia dapat memanfaatkan teknologi untuk menyelesaikan masalah.  
+<br><br>
+Contoh penerapan informatika adalah pembuatan website, aplikasi mobile, game, sistem kasir, dan kecerdasan buatan.
+</div>
+
+<div class="topik" onclick="toggle('m2')">2. Perangkat Keras dan Perangkat Lunak</div>
+<div class="isi" id="m2">
+Perangkat keras (hardware) adalah semua bagian komputer yang bisa dilihat dan disentuh, seperti monitor, keyboard, mouse, CPU, dan printer.  
+<br><br>
+Perangkat lunak (software) adalah program atau aplikasi yang berjalan di komputer, seperti Windows, Linux, browser, Microsoft Word, dan game.  
+<br><br>
+Hardware dan software saling bekerja sama. Tanpa software, hardware tidak berguna. Tanpa hardware, software tidak bisa dijalankan.
+</div>
+
+<div class="topik" onclick="toggle('m3')">3. Internet dan Website</div>
+<div class="isi" id="m3">
+Internet adalah jaringan global yang menghubungkan jutaan komputer dan perangkat di seluruh dunia. Dengan internet, kita dapat mengirim pesan, 
+mencari informasi, menonton video, dan belajar secara online.  
+<br><br>
+Website adalah kumpulan halaman yang berisi teks, gambar, video, dan fitur interaktif yang dapat diakses melalui browser seperti Chrome atau Safari.  
+<br><br>
+Contoh website: website sekolah, toko online, media sosial, dan website pembelajaran.
+</div>
+
+<div class="topik" onclick="toggle('m4')">4. Algoritma dan Pemrograman Dasar</div>
+<div class="isi" id="m4">
+Algoritma adalah langkah-langkah logis dan terurut untuk menyelesaikan suatu masalah.  
+Contoh algoritma dalam kehidupan sehari-hari adalah langkah membuat mi instan atau menyalakan komputer.  
+<br><br>
+Pemrograman adalah proses menuliskan algoritma ke dalam bahasa yang dimengerti komputer, seperti HTML, CSS, dan JavaScript.  
+Dengan pemrograman, kita bisa membuat website, aplikasi, dan berbagai sistem digital.
+</div>
+
+<a href="index.html">⬅ Kembali ke Beranda</a>
+</div>
+
+<script>
+function toggle(id){
+  var isi = document.getElementById(id);
+  if(isi.style.display === "none"){
+    isi.style.display = "block";
+  } else {
+    isi.style.display = "none";
+  }
+}
+</script>
+
+</body>
+</html>

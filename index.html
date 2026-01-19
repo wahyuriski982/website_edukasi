@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Edukasi</title>
+
+  <style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #74ebd5, #ACB6E5);
+   min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg, #43cea2, #185a9d);
+  }
+  
+  .card {
+    background: white;
+    padding: 25px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  }
+  
+  h1 {
+    color: #2c3e50;
+  }
+  
+  p {
+    color: #555;
+  }
+  
+  .menu a {
+  display: block;
+  margin: 12px 0;
+  padding: 14px;
+  background: linear-gradient(135deg, #3498db, #6dd5fa);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+  }
+  
+ .menu a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+.card {
+animation: muncul 0.8s ease;
+}
+
+@keyframes muncul {
+from {
+transform: scale(0.9);
+opacity: 0;
+}
+to {
+transform: scale(1);
+opacity: 1;
+}
+}</style>
+</head>
+<body>
+  
+  <div class="card">
+    <h1>Website Edukasi</h1>
+    <p>Selamat datang di website edukasi buatan saya.</p>
+    
+    <div class="menu">
+      <a href="materi.html">📘 Materi</a>
+      <a href="kuis.html">❓ Kuis</a>
+    </div>
+    
+    <p><i>Dibuat oleh: Riski</i></p>
+  </div>
+  
+</body>
+</html>
